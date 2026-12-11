@@ -14,6 +14,12 @@ Zainstaluj `suchar` jedną komendą. Skrypt automatycznie rozpozna Twój system 
 curl -fsSL https://raw.githubusercontent.com/SucharyAPI/suchary-cli/main/install.sh | sh
 ```
 
+### Homebrew
+
+```bash
+brew install sucharyapi/tap/suchar
+```
+
 ### Windows (PowerShell)
 
 ```powershell
